@@ -1,0 +1,1 @@
+The Material Symbols Outlined font can be downloaded on https://github.com/google/material-design-icons/tree/master/variablefont
