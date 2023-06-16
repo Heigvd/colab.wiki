@@ -4,7 +4,7 @@ If you wish to use CoLab without manually starting a YJS server, you can run it 
 
 ## Dockerfile
 
-From Colab root open the dockerfile : 
+From Colab root open the CoLab-YJS dockerfile : 
 ` /colab-api/src/main/node/colab-yjs/Dockerfile `
 
 You may have to change the AUTHHOST and DBHOST ports corresponding to your Payara and Mongo instances. By default Payara should be running on port 8080 and Mongo on port 27017.
