@@ -1,6 +1,6 @@
 # Docker Setup
 
-If you wish to use CoLab without worrying running a YJS server, you can run it in a Docker container by following this guide.
+If you wish to use CoLab without manually starting a YJS server, you can run it in a Docker container by following this guide.
 
 ## Dockerfile
 
