@@ -24,7 +24,7 @@ You may have to change the AUTHHOST and DBHOST ports corresponding to your Payar
 
 Your CoLab-YJS instance should now be running and exposed on port 4321 (default port but you can change it if needed).
 
-## Configuring CoLab environment variables
+## Configuring CoLab environment variables
 
 From CoLab root open the colab.properties file :
 ` /colab-webapp/colab.properties `
