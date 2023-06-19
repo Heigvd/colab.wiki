@@ -22,5 +22,13 @@ You may have to change the AUTHHOST and DBHOST ports corresponding to your Payar
 1. Start a container from the image by running :
 ` docker run --name CoLab-YJS -dp 127.0.0.1:4321:4321 colab-yjs `
 
-Your CoLab-YJS instance should now be running and exposed on port:4321 !
+Your CoLab-YJS instance should now be running and exposed on port 4321 (default port but you can change it if needed).
+
+## Configuring CoLab environment variables
+
+From CoLab root open the colab.properties file :
+` /colab-webapp/colab.properties `
+
+Here make sure to add the URL for your CoLab-YJS instance, for example running on port 4321:
+` colab.yjs.url=ws://localhost:4321 `
 
