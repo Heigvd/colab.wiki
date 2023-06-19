@@ -4,10 +4,10 @@ This page will guide you through running CoLab-YJS in a docker container, avoidi
 
 ## Dockerfile
 
+You may have to change the AUTHHOST and DBHOST ports corresponding to your Payara and Mongo instances. By default Payara should be running on port 8080 and Mongo on port 27017.
+
 From Colab root open the CoLab-YJS Dockerfile : 
 ` /colab-api/src/main/node/colab-yjs/Dockerfile `
-
-You may have to change the AUTHHOST and DBHOST ports corresponding to your Payara and Mongo instances. By default Payara should be running on port 8080 and Mongo on port 27017.
 
 `ENV AUTHHOST="http://host.docker.internal:<YOUR_PORT_HERE>/"`
 
