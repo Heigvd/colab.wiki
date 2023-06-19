@@ -29,6 +29,5 @@ Your CoLab-YJS instance should now be running and exposed on port 4321 (default 
 From CoLab root open the colab.properties file :
 ` /colab-webapp/colab.properties `
 
-Here make sure to add the URL for your CoLab-YJS instance, for example running on port 4321:
-` colab.yjs.url=ws://localhost:4321 `
+Here make sure to add the URL for your CoLab-YJS instance, for example running on port 4321: ` colab.yjs.url=ws://localhost:4321 `
 
