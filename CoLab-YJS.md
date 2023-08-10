@@ -20,7 +20,7 @@ From Colab root open the CoLab-YJS Dockerfile :
 1. Build image from Dockerfile by running : 
 ` docker build -t colab-yjs . `
 1. Start a container from the image by running :
-` docker run --name CoLab-YJS -dp 127.0.0.1:4321:4321 colab-yjs `
+` docker run --name CoLab-YJS -dp 127.0.0.1:4321:4321 --restart always colab-yjs `
 
 Your CoLab-YJS instance should now be running and exposed on port 4321 (default port but you can change it if needed).
 
