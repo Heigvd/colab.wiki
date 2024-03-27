@@ -31,3 +31,12 @@ From CoLab root open the colab.properties file :
 
 Here make sure to add the URL for your CoLab-YJS instance, for example running on port 4321: ` colab.yjs.url=ws://localhost:4321 `
 
+# MongoDB Setup
+
+We heavily recommend you index your YJS collection in MongoDB by adding a compound index as follows :
+`db['your-collection'].createIndex({
+	docName: 1,
+	value: 1,
+	version: 1,
+});`
+
