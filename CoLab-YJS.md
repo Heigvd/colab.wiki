@@ -34,6 +34,7 @@ Here make sure to add the URL for your CoLab-YJS instance, for example running o
 # MongoDB Setup
 
 We heavily recommend you index your YJS collection in MongoDB by adding a compound index as follows :
+
 `db['your-collection'].createIndex({
 	docName: 1,
 	value: 1,
