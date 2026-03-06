@@ -1,6 +1,6 @@
 # Welcome to the colab wiki!
 
-Here are some links that can be useful.
+Here are some private links that can be useful for AlbaSim team.
 
 ### Platform
 
