@@ -1,0 +1,22 @@
+# Current versions
+
+## Java
+### version
+temurin 11
+
+see [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
+and [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
+
+### end of life
+at least 31.10.2027
+
+## Node
+### version
+20
+
+see [ci.yml > node-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
+
+### end of life
+active support : 22.10.2024
+
+security support : 30.04.2026
