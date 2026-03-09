@@ -20,6 +20,8 @@ https://www.colab-project.ch/
 
 https://github.com/Heigvd/colab/
 
+https://github.com/heigvd/colab/pkgs/container/colab
+
 https://github.com/Heigvd/albasim-catalog/tree/master/charts/coLAB
 
 ### Doc
