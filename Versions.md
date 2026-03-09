@@ -10,6 +10,19 @@ and [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com
 ### end of life
 at least 31.10.2027
 
+## Typescript
+### version
+4.9.5
+
+## React
+### version
+18.2.0
+
+### end of life
+active support : 05.12.2024
+
+security support : alive
+
 ## Node
 ### version
 20
