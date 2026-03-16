@@ -7,7 +7,7 @@ temurin 11
 see 
 * [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
 * [gh-pages.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/gh-pages.yml)
-* [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
+* [pom.xml > java.version / maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
 * [JavaDocExtractor.java > SupportedSourceVersion](https://github.com/Heigvd/colab/blob/main/client-generator-model/src/main/java/ch/colabproject/colab/generator/model/tools/JavaDocExtractor.java)
 
 ### end of life
