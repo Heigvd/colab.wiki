@@ -10,6 +10,10 @@ and [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com
 ### end of life
 at least 31.10.2027
 
+### direct dependencies
+* Jakarta (see [compatibility matrix](https://en.wikipedia.org/wiki/Jakarta_EE))
+
+
 ## Typescript
 ### version
 4.9.5
