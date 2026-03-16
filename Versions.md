@@ -4,8 +4,11 @@
 ### version
 temurin 11
 
-see [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml), [gh-pages.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/gh-pages.yml)
-and [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
+see 
+* [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
+* [gh-pages.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/gh-pages.yml)
+* [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
+* [JavaDocExtractor.java](https://github.com/Heigvd/colab/blob/main/client-generator-model/src/main/java/ch/colabproject/colab/generator/model/tools/JavaDocExtractor.java)
 
 ### end of life
 at least 31.10.2027
