@@ -4,7 +4,7 @@
 ### version
 temurin 11
 
-see [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
+see [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml), [gh-pages.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/gh-pages.yml)
 and [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
 
 ### end of life
