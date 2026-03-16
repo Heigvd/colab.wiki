@@ -9,6 +9,7 @@ see
 * [gh-pages.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/gh-pages.yml)
 * [pom.xml > java.version / maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
 * [JavaDocExtractor.java > SupportedSourceVersion](https://github.com/Heigvd/colab/blob/main/client-generator-model/src/main/java/ch/colabproject/colab/generator/model/tools/JavaDocExtractor.java)
+* [Dockerfile > FROM eclipse-temurin](https://github.com/Heigvd/colab/blob/main/colab-webapp/src/main/docker/colab/Dockerfile)
 
 ### end of life
 at least 31.10.2027
