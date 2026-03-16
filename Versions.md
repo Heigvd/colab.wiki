@@ -10,10 +10,6 @@ and [pom.xml > maven.compiler.source + maven.compiler.target](https://github.com
 ### end of life
 at least 31.10.2027
 
-### direct dependencies
-* Jakarta (see [compatibility matrix](https://en.wikipedia.org/wiki/Jakarta_EE))
-
-
 ## Typescript
 ### version
 4.9.5
@@ -37,3 +33,8 @@ see [ci.yml > node-version](https://github.com/Heigvd/colab/blob/main/.github/wo
 active support : 22.10.2024
 
 security support : 30.04.2026
+
+# Upgrade
+## Java
+### direct dependencies
+* Jakarta (see [compatibility matrix](https://en.wikipedia.org/wiki/Jakarta_EE))
