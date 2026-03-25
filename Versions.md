@@ -1,5 +1,7 @@
 # Current versions
 
+last update : 25.03.2026
+
 ## Java
 ### version
 11 temurin
@@ -62,3 +64,4 @@ albasim-catalog > charts > coLAB > ... > templates > mongo.yaml
 ## Java
 ### direct dependencies
 * Jakarta (see [compatibility matrix](https://en.wikipedia.org/wiki/Jakarta_EE))
+  * payara (see [jakarta > compatible products > Jakarta EE xx > Jakarta EE 10 Platform Compatible Products > Payara Server Community](https://jakarta.ee/compatibility/))
