@@ -2,17 +2,17 @@
 
 ## Java
 ### version
-temurin 11
+11 temurin
 
-see 
+### end of life
+at least 31.10.2027 (see https://endoflife.date/eclipse-temurin)
+
+### where 
 * [ci.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
 * [gh-pages.yml > java-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/gh-pages.yml)
 * [pom.xml > java.version / maven.compiler.source + maven.compiler.target](https://github.com/Heigvd/colab/blob/main/pom.xml)
 * [JavaDocExtractor.java > SupportedSourceVersion](https://github.com/Heigvd/colab/blob/main/client-generator-model/src/main/java/ch/colabproject/colab/generator/model/tools/JavaDocExtractor.java)
 * [Dockerfile > FROM eclipse-temurin](https://github.com/Heigvd/colab/blob/main/colab-webapp/src/main/docker/colab/Dockerfile)
-
-### end of life
-at least 31.10.2027
 
 ## Typescript
 ### version
@@ -23,7 +23,7 @@ at least 31.10.2027
 18.2.0
 
 ### end of life
-active support : 05.12.2024
+active support : dead since 05.12.2024
 
 security support : alive
 
@@ -34,9 +34,29 @@ security support : alive
 see [ci.yml > node-version](https://github.com/Heigvd/colab/blob/main/.github/workflows/ci.yml)
 
 ### end of life
-active support : 22.10.2024
+active support : dead since 22.10.2024 (see https://endoflife.date/nodejs)
 
-security support : 30.04.2026
+security support : in a few days : 30.04.2026
+
+## PostgreSQL
+### version
+14 alpine
+
+### end of life
+in a few months : 12.11.2026 (see https://endoflife.date/postgresql)
+
+### where
+albasim-catalog > charts > coLAB > ... > templates > postgres.yaml
+
+## Mongo
+### version
+4.4
+
+### end of life
+dead since 29.02.2024 (see https://endoflife.date/mongodb)
+
+### where
+albasim-catalog > charts > coLAB > ... > templates > mongo.yaml
 
 # Upgrade
 ## Java
