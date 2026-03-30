@@ -65,5 +65,5 @@ albasim-catalog > charts > coLAB > ... > templates > mongo.yaml
 ### Java direct dependencies
 * Jakarta (see [compatibility matrix](https://en.wikipedia.org/wiki/Jakarta_EE))
   * payara (see [jakarta > compatible products > Jakarta EE xx > Jakarta EE xx Platform Compatible Products > Payara Server Community](https://jakarta.ee/compatibility/))
-    * eclipse link (hint in payara-bom)
-    * arquillian (hint in payara-bom)
+    * eclipse link (hint in [payara pom.xml (choose the branche)](https://github.com/payara/Payara/blob/main/pom.xml))
+    * arquillian (hint in [payara test samples pom.xml (choose the branche)](https://github.com/payara/Payara/blob/main/appserver/tests/payara-samples/pom.xml))
