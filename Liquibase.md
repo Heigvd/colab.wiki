@@ -1,25 +1,12 @@
 ### Changes in the data model
 
-When changes are made to the data model, the database must be updated to reflect these changes.
+see [the wiki page of Wegas](https://github.com/Heigvd/Wegas/wiki/Liquibase).
 
-As explained above, two databases are used:
-1. the first to run tests: the "colab\_test" database);
-2. the second for live usage (local dev, prod, ...): the "colab" database.
+The two databases are : 
+1. colab_test to run automated tests
+1. colab for live usage
 
-The way in which these changes are reflected is different in each case.
-
-#### Test database
-The test database is automatically reset before running the tests (JPA drop-and-create strategy). Thus, all data are loss... But the database structure is up-to-date regarding the datamodel.
-
-
-#### Live Database
-Data loss is not an option for the live database. Thus, database must be thoroughly migrated to reflect the JPA model.
-
-Such refactors are defined with the help of [LiquiBase](https://www.liquibase.org/). They are applied during the deploymenet of the webapp. They're stored in the `colab-api/src/main/resources/META-INF/dbchangelogs/`.
-
-Writing those changeLogs may be painfull. Luckily, LiquiBase ships with handy tools ([dowload here](https://github.com/liquibase/liquibase/releases)) to ease writing changeLogs. We are especially interested in the `diffChangeLog` tool. 
-
-This tool compute a changeLog between a database and a reference. In our case, the database is the live database, the reference is the test database. Here is an script which stores the diff changeLog in a XML file named after the current timestamp.
+The changelogs are stored in `src/main/resources/META-INF/dbchangelogs`.
 
 ```sh
 #!/bin/bash
@@ -74,12 +61,14 @@ fi
 ```
 
 #### Summary 
-1. Do changes in the datamodel and re-build colab-api
-1. Run any test (eg. `ProjectRestEndpointTest#testUpdateProject`)
-1. Execute the diff script
+1. Do changes in the datamodel
+1. Build colab-api (`mvn -pl colab-api install -DskipTests`)
+1. Run any test (eg. `mvn test -pl colab-tests -Dtest=ProjectRestEndpointTest#testUpdateProject`)
+1. Execute the liquibase diff script (`run-liquibase-diff.sh`)
 1. Review the changeLog 
-1. Move it to the changelogs directory and rebuild the app
-1. Re-deploy
+1. Move it to the changelogs directory (`colab-api/src/main/resources/META-INF/dbchangelogs/`)
+1. Build the app (`mvn install -DskipTests -DskipWebappYarn`)
+1. Deploy colab (`./run` in colab-webapp)
 
 
 #### Resources
