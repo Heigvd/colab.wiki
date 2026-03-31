@@ -26,9 +26,9 @@ https://github.com/Heigvd/albasim-catalog/tree/master/charts/coLAB
 
 ### Doc
 
-https://drive.google.com/drive/folders/1kGAGwAnRBZdi6L2BqRQwJ4xjrzjWUHQS?usp=drive_link
+[Google Drive > AlbaSim > co.LAB](https://drive.google.com/drive/folders/1kGAGwAnRBZdi6L2BqRQwJ4xjrzjWUHQS?usp=drive_link)
 
-https://drive.google.com/drive/folders/1HdC2q_QF4_-WIYGQ8NEg4p_748JM6aty?usp=drive_link
+[archived Google Drive > AlbaSim > co.LAB project](https://drive.google.com/drive/folders/1HdC2q_QF4_-WIYGQ8NEg4p_748JM6aty?usp=drive_link)
 
 ### Jira
 
