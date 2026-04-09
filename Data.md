@@ -1,4 +1,3 @@
-# Data
 ## General concepts
 `ColabEntity` is a simple interface which depicts persisted object that may be exchanged with clients.
 
