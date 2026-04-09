@@ -64,6 +64,8 @@ A `Token` grants access to a specific action :
 * verify local account mail
 * reset local account password
 
+A token is sent by e-mail or given with a URL.
+
 
 ## Cron job
 
