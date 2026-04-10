@@ -24,6 +24,8 @@ https://github.com/heigvd/colab/pkgs/container/colab
 
 https://github.com/Heigvd/albasim-catalog/tree/master/charts/coLAB
 
+https://heigvd.github.io/colab/
+
 ### Documentation
 
 [Google Drive > AlbaSim > co.LAB](https://drive.google.com/drive/folders/1kGAGwAnRBZdi6L2BqRQwJ4xjrzjWUHQS?usp=drive_link)
